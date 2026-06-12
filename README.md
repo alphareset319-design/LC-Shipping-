@@ -1,2 +1,2 @@
 # LC-Shipping-
-a website for LC Shipping company 
+LC Shipping website 
